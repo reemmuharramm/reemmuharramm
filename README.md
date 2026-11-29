@@ -4,7 +4,7 @@
 - CCNP-level study: Routing (Static, OSPF, EIGRP, and BGP), MPLS, L3VPN, L2VPN
 
 ## What I work with
-- **Routing:** OSPF (areas, authentication), EIGRP (classic & named), BGP (iBGP/eBGP)
+- **Routing:** Static, OSPF (areas, authentication), EIGRP (classic & named), BGP (iBGP/eBGP), and redistribution
 - **MPLS:** LDP, Traffic Engineering, L3VPN, L2VPN (AToM)
 - **Tools:** GNS3, Packet Tracer
 
