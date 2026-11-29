@@ -6,5 +6,5 @@
 ## What I work with
 - **Routing:** OSPF (areas, authentication), EIGRP (classic & named), BGP (iBGP/eBGP)
 - **MPLS:** LDP, Traffic Engineering, L3VPN, L2VPN (AToM)
-- **Tools:** [GNS3 / EVE-NG / Packet Tracer], Python
+- **Tools:** [GNS3, Packet Tracer]
 
